@@ -1,0 +1,153 @@
+/* =================================================
+   RESPONSIVE GLOBAL - APLIKASI PERKULIAHAN
+   Dashboard | Tugas | Form | Jadwal | Catatan
+================================================= */
+
+/* ================= DEFAULT ================= */
+body {
+  overflow-x: hidden;
+}
+
+
+/* ---------------- TABLET & KE BAWAH ---------------- */
+@media (max-width: 992px) {
+
+  /* DASHBOARD */
+  .sidebar {
+    display: none !important;
+  }
+
+  .content {
+    margin-left: 0 !important;
+  }
+
+  .topbar {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  /* UMUM */
+  .container,
+  .container-fluid {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+}
+
+
+/* ---------------- TABLET ---------------- */
+@media (max-width: 768px) {
+
+  /* HEADER HALAMAN TUGAS */
+  header h1 {
+    font-size: 1.3rem;
+  }
+
+  header h4 {
+    font-size: 1rem;
+    margin-top: 1rem !important;
+  }
+
+  /* FILTER & ACTION */
+  form.row.g-2 .col-md-9,
+  form.row.g-2 .col-md-3 {
+    width: 100%;
+  }
+
+  .d-flex.justify-content-between {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .d-flex.justify-content-between > a,
+  .d-flex.justify-content-between > form {
+    width: 100%;
+  }
+
+  /* FORM CARD */
+  .card {
+    margin-bottom: 1rem;
+  }
+}
+
+
+/* ---------------- MOBILE ---------------- */
+@media (max-width: 576px) {
+
+  body {
+    font-size: 14px;
+  }
+
+  /* HEADER */
+  header {
+    padding: 1.5rem 1rem;
+  }
+
+  header h1 {
+    font-size: 1.1rem;
+  }
+
+  header h4 {
+    font-size: .95rem;
+  }
+
+  /* CARD GLOBAL */
+  .card {
+    border-radius: .85rem;
+  }
+
+  .card-header h5 {
+    font-size: .95rem;
+  }
+
+  .card-body h6 {
+    font-size: .9rem;
+  }
+
+  .card-body p {
+    font-size: .85rem;
+  }
+
+  /* CARD TUGAS */
+  .card-body .btn {
+    padding: 4px 8px;
+    font-size: .75rem;
+  }
+
+  .card-body .d-flex.gap-2 {
+    flex-wrap: wrap;
+  }
+
+  /* FORM (TAMBAH / EDIT) */
+  .form-label {
+    font-size: .85rem;
+  }
+
+  .form-control,
+  .form-select {
+    font-size: .85rem;
+    padding: 8px;
+  }
+
+  .d-grid .btn {
+    font-size: .9rem;
+    padding: 10px;
+  }
+
+  /* TABLE */
+  .table {
+    font-size: 12px;
+  }
+
+  .table th,
+  .table td {
+    white-space: nowrap;
+  }
+
+  /* FOOTER */
+  footer h6 {
+    font-size: .7rem;
+    padding: 0 10px;
+    line-height: 1.4;
+  }
+}

@@ -1,0 +1,110 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Open Sans", sans-serif;
+}
+
+/* Body */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #dfdfdf;
+}
+
+/* Register Box */
+.register-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 440px;
+  padding: 30px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Header */
+.register-header {
+  text-align: center;
+  margin: 10px 0 25px;
+}
+
+.register-header header {
+  color: #333;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+/* Input */
+.input-box .input-field {
+  width: 100%;
+  height: 50px;
+  font-size: 16px;
+  padding: 0 20px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 30px;
+  outline: none;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.input-box .input-field:focus {
+  width: 105%;
+}
+
+::placeholder {
+  font-weight: 500;
+  color: #666;
+}
+
+/* Submit */
+.input-submit {
+  position: relative;
+  width: 100%;
+}
+
+.submit-btn {
+  width: 100%;
+  height: 50px;
+  background: #222;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submit-btn:hover {
+  background: #000;
+  transform: scale(1.05);
+}
+
+.input-submit label {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  color: #fff;
+  transform: translate(-50%, -50%);
+  cursor: pointer;
+}
+
+/* Login Link */
+.login-link {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.login-link a {
+  color: #000;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.login-link a:hover {
+  text-decoration: underline;
+}

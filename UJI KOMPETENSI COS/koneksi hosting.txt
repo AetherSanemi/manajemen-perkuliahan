@@ -1,0 +1,16 @@
+<?php
+
+$host     = "sql311.infinityfree.com";
+$user     = "if0_39936014";
+$password = "Fadil0911";
+$database = "if0_39936014_manajemen_kuliah";
+
+// Buat koneksi
+$koneksi = mysqli_connect($host, $user, $password, $database);
+
+// Cek koneksi
+if (!$koneksi) {
+    die("Koneksi database gagal: " . mysqli_connect_error());
+}
+
+?>
